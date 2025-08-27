@@ -1,1 +1,1 @@
-# Get-Node-Value
+I set two pointers, first and second, both starting at the head of the list. Then I move the first pointer ahead by the number of steps equal to positionFromTail. After that, I move both pointers forward together until first reaches the end of the list. At that point, the second pointer is exactly at the node I need, so I return its data.
